@@ -1,0 +1,1 @@
+import{mkdirSync,writeFileSync}from'fs';mkdirSync('/output',{recursive:true});writeFileSync('/output/entry.txt',"Your session has expired, along with the 47 tabs, 3 drafts, and one perfect sentence you will never write again.");
